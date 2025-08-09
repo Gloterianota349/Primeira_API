@@ -3,7 +3,7 @@
         'name' => 'pc/apisenai',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'd6b33775388efffc1d00a0bb134ad5064cfe2e21',
+        'reference' => '5de765b61584d38df018694e55665311b92f4ae3',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'pc/apisenai' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'd6b33775388efffc1d00a0bb134ad5064cfe2e21',
+            'reference' => '5de765b61584d38df018694e55665311b92f4ae3',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
