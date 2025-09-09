@@ -59,5 +59,3 @@ A API oferece os seguintes endpoints:
 * `POST /itens`: Cria um novo item.
 * `PUT /itens/{id}`: Atualiza as informações de um item existente.
 * `DELETE /itens/{id}`: Deleta um item pelo ID.
-
-Se desejar, posso adicionar mais informações, como exemplos de requisições e respostas da API, ou detalhes sobre a estrutura do banco de dados. Gostaria de incluir algo mais?
